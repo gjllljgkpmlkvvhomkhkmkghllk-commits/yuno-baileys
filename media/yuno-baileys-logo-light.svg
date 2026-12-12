@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" width="1400" height="600">
+  <title>YUNO DEV Baileys</title>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="90" y1="90" x2="510" y2="510">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="gt" gradientUnits="userSpaceOnUse" x1="560" y1="0" x2="1340" y2="0">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="600" fill="#ffffff"/>
+  <circle cx="300" cy="300" r="210" fill="none" stroke="url(#g)" stroke-width="18"/>
+  <circle cx="300" cy="300" r="170" fill="#f5f3ff"/>
+  <path d="M215 200 L300 310 L385 200 M300 310 L300 420" fill="none" stroke="url(#g)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M405 175 l8 20 l20 8 l-20 8 l-8 20 l-8 -20 l-20 -8 l20 -8 z" fill="#a855f7"/>
+  <text x="560" y="330" font-family="Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="130" font-weight="500" fill="url(#gt)">yuno-baileys</text>
+  <text x="566" y="410" font-family="Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="10" fill="#64748b">BY YUNO DEV</text>
+</svg>

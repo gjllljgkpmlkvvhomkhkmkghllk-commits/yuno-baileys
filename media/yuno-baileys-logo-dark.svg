@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" width="1400" height="600">
+  <title>YUNO DEV Baileys</title>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="135" y1="110" x2="465" y2="490">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+    <linearGradient id="gt" gradientUnits="userSpaceOnUse" x1="560" y1="0" x2="1100" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="600" rx="40" fill="#0b1020"/>
+  <polygon points="300,100 475,200 475,400 300,500 125,400 125,200" fill="#121a35" stroke="url(#g)" stroke-width="14" stroke-linejoin="round"/>
+  <polygon points="300,140 440,220 440,380 300,460 160,380 160,220" fill="none" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M225 215 L300 310 L375 215 M300 310 L300 400" fill="none" stroke="url(#g)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="375" cy="215" r="9" fill="#ffffff"/>
+  <text x="560" y="300" font-family="Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="10" fill="#ffffff">YUNO DEV</text>
+  <text x="564" y="400" font-family="Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="92" font-weight="300" letter-spacing="6" fill="url(#gt)">baileys</text>
+  <text x="566" y="465" font-family="Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="5" fill="#94a3b8">WHATSAPP MULTI-DEVICE LIBRARY</text>
+</svg>

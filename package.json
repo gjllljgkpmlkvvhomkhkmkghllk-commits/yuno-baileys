@@ -14,7 +14,11 @@
       "types": "./src/Voip/baileys-voip/dist/index.d.ts",
       "default": "./src/Voip/baileys-voip/dist/index.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./sender": {
+      "types": "./src/username/sender.d.ts",
+      "default": "./src/username/sender.js"
+    }
   },
   "scripts": {
     "preinstall": "node ./engine-requirements.js",

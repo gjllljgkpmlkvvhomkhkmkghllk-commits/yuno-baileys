@@ -1,6 +1,6 @@
 {
   "name": "@yunodev/baileys",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "YUNO DEV Baileys — a WhatsApp Web API library maintained by YUNO DEV, forked from Elaina Baileys (rexxhayanasi) and the original Baileys.",
   "main": "src/index.js",
   "types": "src/index.d.ts",

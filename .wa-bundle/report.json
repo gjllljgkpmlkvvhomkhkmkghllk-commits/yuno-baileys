@@ -1,0 +1,15 @@
+{
+  "pinned": 1058778011,
+  "live": 1058830643,
+  "analyzed": 1058830643,
+  "verdict": "bump-only",
+  "protoGaps": 0,
+  "missingMessage": [],
+  "gaps": [],
+  "undeclared": 75,
+  "verifyPassed": true,
+  "protocolTouched": false,
+  "snapshot": "/home/runner/work/yuno-baileys/yuno-baileys/.wa-bundle/1058830643",
+  "comparedWith": null,
+  "diff": null
+}

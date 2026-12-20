@@ -1724,6 +1724,8 @@ export namespace proto {
     }
 
     interface IBotMetadata {
+        promptTemplateMetadata?: (proto.IBotPromptTemplateMetadata|null);
+        streamPhase?: (number|null);
         responsePartMetadata?: (proto.IBotResponsePartMetadata|null);
         interjectionMetadata?: (proto.IBotInterjectionMetadata|null);
         responseStoppedByUser?: (boolean|null);
@@ -1773,6 +1775,8 @@ export namespace proto {
     }
 
     class BotMetadata implements IBotMetadata {
+        public promptTemplateMetadata?: (proto.IBotPromptTemplateMetadata|null);
+        public streamPhase?: (number|null);
         public responsePartMetadata?: (proto.IBotResponsePartMetadata|null);
         public interjectionMetadata?: (proto.IBotInterjectionMetadata|null);
         public responseStoppedByUser?: (boolean|null);
@@ -2776,6 +2780,7 @@ export namespace proto {
     namespace CertChain {
 
         interface INoiseCertificate {
+            altSignature?: (Uint8Array|null);
             details?: (Uint8Array|null);
             signature?: (Uint8Array|null);
         }
@@ -2796,6 +2801,8 @@ export namespace proto {
         namespace NoiseCertificate {
 
             interface IDetails {
+                altKey?: (Uint8Array|null);
+                certificateProfile?: (number|null);
                 serial?: (number|null);
                 issuerSerial?: (number|null);
                 key?: (Uint8Array|null);
@@ -4578,12 +4585,14 @@ export namespace proto {
 
 
         interface INewsletterChatsMigration {
+            channelsFolder?: (boolean|null);
             effectiveMigrated?: (boolean|null);
             countdownEndsAt?: (number|Long|null);
             rolledBack?: (boolean|null);
         }
 
         class NewsletterChatsMigration implements INewsletterChatsMigration {
+            public channelsFolder?: (boolean|null);
             constructor(p?: proto.DeviceCapabilities.INewsletterChatsMigration);
             public effectiveMigrated?: (boolean|null);
             public countdownEndsAt?: (number|Long|null);
@@ -5488,6 +5497,7 @@ export namespace proto {
         }
 
         interface IClientHello {
+            serverAuthProfile?: (number|null);
             ephemeral?: (Uint8Array|null);
             "static"?: (Uint8Array|null);
             payload?: (Uint8Array|null);
@@ -5501,6 +5511,7 @@ export namespace proto {
         }
 
         class ClientHello implements IClientHello {
+            public serverAuthProfile?: (number|null);
             constructor(p?: proto.HandshakeMessage.IClientHello);
             public ephemeral?: (Uint8Array|null);
             public static?: (Uint8Array|null);
@@ -6325,6 +6336,7 @@ export namespace proto {
     }
 
     interface IMessage {
+        upiQrImageMessage?: (proto.Message.IUpiQrImageMessage|null);
         audioStickerPackMessage?: (proto.Message.IFutureProofMessage|null);
         instantVideoMessage?: (proto.Message.IVideoMessage|null);
         paymentDetailsMessage?: (proto.Message.IPaymentDetailsMessage|null);
@@ -6451,6 +6463,7 @@ export namespace proto {
     }
 
     class Message implements IMessage {
+        public upiQrImageMessage?: (proto.Message.IUpiQrImageMessage|null);
         public audioStickerPackMessage?: (proto.Message.IFutureProofMessage|null);
         public instantVideoMessage?: (proto.Message.IVideoMessage|null);
         public paymentDetailsMessage?: (proto.Message.IPaymentDetailsMessage|null);
@@ -6585,6 +6598,27 @@ export namespace proto {
     }
 
     namespace Message {
+        interface IUpiQrImageMessage {
+            imageMessage?: (proto.Message.IImageMessage|null);
+            isPaymentRequest?: (boolean|null);
+        }
+
+        class UpiQrImageMessage implements IUpiQrImageMessage {
+            constructor(p?: proto.Message.IUpiQrImageMessage);
+            public imageMessage?: (proto.Message.IImageMessage|null);
+            public isPaymentRequest?: (boolean|null);
+            public _imageMessage?: "imageMessage";
+            public _isPaymentRequest?: "isPaymentRequest";
+            public static create(properties?: proto.Message.IUpiQrImageMessage): proto.Message.UpiQrImageMessage;
+            public static encode(m: proto.Message.IUpiQrImageMessage, w?: $protobuf.Writer): $protobuf.Writer;
+            public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.Message.UpiQrImageMessage;
+            public static fromObject(d: { [k: string]: any }): proto.Message.UpiQrImageMessage;
+            public static toObject(m: proto.Message.UpiQrImageMessage, o?: $protobuf.IConversionOptions): { [k: string]: any };
+            public toJSON(): { [k: string]: any };
+            public static getTypeUrl(typeUrlPrefix?: string): string;
+        }
+
+
         interface IPaymentDetailsMessage {
             serviceType?: (number|null);
             amount?: (proto.IMoney|null);
@@ -6691,10 +6725,12 @@ export namespace proto {
 
 
         interface IChatModeFutureProof {
+            internalPilot?: (proto.Message.ChatModeFutureProof.IInternalPilotTrigger|null);
             chatMode?: (number|null);
         }
 
         class ChatModeFutureProof implements IChatModeFutureProof {
+            public internalPilot?: (proto.Message.ChatModeFutureProof.IInternalPilotTrigger|null);
             constructor(p?: proto.Message.IChatModeFutureProof);
             public chatMode?: (number|null);
             public _chatMode?: "chatMode";
@@ -14270,6 +14306,23 @@ export namespace proto {
         public static getTypeUrl(typeUrlPrefix?: string): string;
     }
 
+    interface IBotPromptTemplateMetadata {
+        promptKey?: (string|null);
+    }
+
+    class BotPromptTemplateMetadata implements IBotPromptTemplateMetadata {
+        constructor(p?: proto.IBotPromptTemplateMetadata);
+        public promptKey?: (string|null);
+        public _promptKey?: "promptKey";
+        public static create(properties?: proto.IBotPromptTemplateMetadata): proto.BotPromptTemplateMetadata;
+        public static encode(m: proto.IBotPromptTemplateMetadata, w?: $protobuf.Writer): $protobuf.Writer;
+        public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.BotPromptTemplateMetadata;
+        public static fromObject(d: { [k: string]: any }): proto.BotPromptTemplateMetadata;
+        public static toObject(m: proto.BotPromptTemplateMetadata, o?: $protobuf.IConversionOptions): { [k: string]: any };
+        public toJSON(): { [k: string]: any };
+        public static getTypeUrl(typeUrlPrefix?: string): string;
+    }
+
     interface IReportingTokenInfo {
         reportingTagTimestamp?: (number|Long|null);
         reportingTag?: (Uint8Array|null);
@@ -15081,6 +15134,8 @@ export namespace proto {
     }
 
     interface ISyncActionValue {
+        channelsFolderChatPreferenceAction?: (proto.SyncActionValue.IChannelsFolderChatPreferenceAction|null);
+        labelScheduleAction?: (proto.SyncActionValue.ILabelScheduleAction|null);
         teeClusterAssignmentAction?: (proto.SyncActionValue.ITeeClusterAssignmentAction|null);
         businessFolderChatPreferenceAction?: (proto.SyncActionValue.IBusinessFolderChatPreferenceAction|null);
         hatchCvmSecretAction?: (proto.SyncActionValue.IHatchCVMSecretAction|null);
@@ -15178,6 +15233,8 @@ export namespace proto {
     }
 
     class SyncActionValue implements ISyncActionValue {
+        public channelsFolderChatPreferenceAction?: (proto.SyncActionValue.IChannelsFolderChatPreferenceAction|null);
+        public labelScheduleAction?: (proto.SyncActionValue.ILabelScheduleAction|null);
         public teeClusterAssignmentAction?: (proto.SyncActionValue.ITeeClusterAssignmentAction|null);
         public businessFolderChatPreferenceAction?: (proto.SyncActionValue.IBusinessFolderChatPreferenceAction|null);
         public hatchCvmSecretAction?: (proto.SyncActionValue.IHatchCVMSecretAction|null);
@@ -15283,6 +15340,84 @@ export namespace proto {
     }
 
     namespace SyncActionValue {
+        interface ILabelScheduleAction {
+            notificationScheduleEnabled?: (boolean|null);
+            windows?: (proto.SyncActionValue.LabelScheduleAction.IScheduleWindow[]|null);
+            muteOutside?: (boolean|null);
+            hideOutside?: (boolean|null);
+            unmutedUntilMs?: (number|Long|null);
+            unhiddenUntilMs?: (number|Long|null);
+        }
+
+        class LabelScheduleAction implements ILabelScheduleAction {
+            constructor(p?: proto.SyncActionValue.ILabelScheduleAction);
+            public notificationScheduleEnabled?: (boolean|null);
+            public windows?: (proto.SyncActionValue.LabelScheduleAction.IScheduleWindow[]|null);
+            public muteOutside?: (boolean|null);
+            public hideOutside?: (boolean|null);
+            public unmutedUntilMs?: (number|Long|null);
+            public unhiddenUntilMs?: (number|Long|null);
+            public _notificationScheduleEnabled?: "notificationScheduleEnabled";
+            public _muteOutside?: "muteOutside";
+            public _hideOutside?: "hideOutside";
+            public _unmutedUntilMs?: "unmutedUntilMs";
+            public _unhiddenUntilMs?: "unhiddenUntilMs";
+            public static create(properties?: proto.SyncActionValue.ILabelScheduleAction): proto.SyncActionValue.LabelScheduleAction;
+            public static encode(m: proto.SyncActionValue.ILabelScheduleAction, w?: $protobuf.Writer): $protobuf.Writer;
+            public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.LabelScheduleAction;
+            public static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LabelScheduleAction;
+            public static toObject(m: proto.SyncActionValue.LabelScheduleAction, o?: $protobuf.IConversionOptions): { [k: string]: any };
+            public toJSON(): { [k: string]: any };
+            public static getTypeUrl(typeUrlPrefix?: string): string;
+        }
+
+        namespace LabelScheduleAction {
+            interface IScheduleWindow {
+                days?: (number|null);
+                startMinutes?: (number|null);
+                endMinutes?: (number|null);
+            }
+
+            class ScheduleWindow implements IScheduleWindow {
+                constructor(p?: proto.SyncActionValue.LabelScheduleAction.IScheduleWindow);
+                public days?: (number|null);
+                public startMinutes?: (number|null);
+                public endMinutes?: (number|null);
+                public _days?: "days";
+                public _startMinutes?: "startMinutes";
+                public _endMinutes?: "endMinutes";
+                public static create(properties?: proto.SyncActionValue.LabelScheduleAction.IScheduleWindow): proto.SyncActionValue.LabelScheduleAction.ScheduleWindow;
+                public static encode(m: proto.SyncActionValue.LabelScheduleAction.IScheduleWindow, w?: $protobuf.Writer): $protobuf.Writer;
+                public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.LabelScheduleAction.ScheduleWindow;
+                public static fromObject(d: { [k: string]: any }): proto.SyncActionValue.LabelScheduleAction.ScheduleWindow;
+                public static toObject(m: proto.SyncActionValue.LabelScheduleAction.ScheduleWindow, o?: $protobuf.IConversionOptions): { [k: string]: any };
+                public toJSON(): { [k: string]: any };
+                public static getTypeUrl(typeUrlPrefix?: string): string;
+            }
+
+
+        }
+
+
+
+        interface IChannelsFolderChatPreferenceAction {
+            preference?: (number|null);
+        }
+
+        class ChannelsFolderChatPreferenceAction implements IChannelsFolderChatPreferenceAction {
+            constructor(p?: proto.SyncActionValue.IChannelsFolderChatPreferenceAction);
+            public preference?: (number|null);
+            public _preference?: "preference";
+            public static create(properties?: proto.SyncActionValue.IChannelsFolderChatPreferenceAction): proto.SyncActionValue.ChannelsFolderChatPreferenceAction;
+            public static encode(m: proto.SyncActionValue.IChannelsFolderChatPreferenceAction, w?: $protobuf.Writer): $protobuf.Writer;
+            public static decode(r: ($protobuf.Reader|Uint8Array), l?: number): proto.SyncActionValue.ChannelsFolderChatPreferenceAction;
+            public static fromObject(d: { [k: string]: any }): proto.SyncActionValue.ChannelsFolderChatPreferenceAction;
+            public static toObject(m: proto.SyncActionValue.ChannelsFolderChatPreferenceAction, o?: $protobuf.IConversionOptions): { [k: string]: any };
+            public toJSON(): { [k: string]: any };
+            public static getTypeUrl(typeUrlPrefix?: string): string;
+        }
+
+
         interface ITeeClusterAssignmentAction {
             clusterId?: (Uint8Array|null);
             membershipPublicKey?: (Uint8Array|null);

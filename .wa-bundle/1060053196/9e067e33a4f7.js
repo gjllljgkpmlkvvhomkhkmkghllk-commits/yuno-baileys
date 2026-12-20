@@ -1,0 +1,3 @@
+;/*FB_PKG_DELIM*/
+
+__d("WAWebInactiveTabConflict.react",["fbt","WAWebConflict.react","WAWebFbtCommon","WAWebNoop","react"],(function(t,n,r,o,a,i,l,s){var e,u=e||(e=o("react"));function c(e){var t=e.onUseHere,n=e.takingOver,o=n===void 0?!1:n;return u.jsx(r("WAWebConflict.react"),{cancelText:r("WAWebFbtCommon")("Close"),onCancel:d,okText:o?s._(/*BTDS*/"Connecting\u2026"):s._(/*BTDS*/"Use here"),onOK:o?r("WAWebNoop"):t,children:s._(/*BTDS*/"WhatsApp is open in another window. Click \"Use here\" to use WhatsApp in this window.")})}c.displayName=c.name+" [from "+i.id+"]";function d(){window.open("https://www.whatsapp.com/","_self")}l.default=c}),226);
